@@ -38,3 +38,35 @@ svg{display:block;max-width:100%;height:auto}strong{font-variant-numeric:tabular
 #queue b{color:#82edd5;text-align:right}#trail{font:14px/1.5 Consolas,monospace;margin:12px 0}#trail div{margin-bottom:7px}#trail i{font-style:normal;color:#83e4cb}
 #state{font-size:14px}#case a{color:#d7c7ff}.below h2,.chart h2{font-size:21px}
 @media(max-width:900px){.workspace{grid-template-columns:1fr}.title{padding:20px 0}#queue button{grid-template-columns:1fr 1fr;font-size:13px}#queue b{text-align:left}#tags{gap:7px;font-size:12px}}
+
+:root{--bg:#0a1113;--ink:#edf5f5;--accent:#ffba70;--on:#101516;--card:#101a1d;--line:#304044;--sub:#b1c5c6}
+main{max-width:1270px}header{min-height:66px}.brand i{background:none;color:var(--accent);width:35px}.brand i svg{width:35px}
+h1{font-size:clamp(32px,4vw,48px);letter-spacing:-.045em}.title{padding:22px 0}.panel,#case{border-radius:0;background:transparent;border:0;padding:20px 0}
+.workspace{grid-template-columns:minmax(0,1.7fr) minmax(350px,1fr);border-top:1px solid var(--line);gap:30px;margin:0}
+#case,.below>section+section{padding:20px 0 18px 26px;border-left:1px solid var(--line);gap:10px}#case .read{border-color:var(--line)}#case a{color:#fff}
+button,select,.label{border-radius:4px;min-height:42px}.label{padding:3px 0;min-height:0;border:0;color:var(--sub)}
+#queue .picked,#queue button:hover{background:#1d3436}#queue .picked{box-shadow:inset 3px 0 var(--accent)}
+#queue button{grid-template-columns:1.4fr 1.2fr 1fr 1.4fr;padding:12px 9px}#paging,#axis{display:flex;align-items:center;justify-content:space-between;color:var(--sub);font-size:14px}#axis{padding-left:5%;font:14px Consolas,monospace}#paging{padding:9px 0}
+#tags{gap:8px 20px;margin-top:12px}.follow{color:var(--accent);font-size:15px}
+#outcomes{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:1fr 1.45fr;align-items:center;gap:26px}
+#outcomes h2{font-size:20px}#outcomes p{margin-bottom:0;color:var(--sub);font-size:15px}#outcomes b{color:#fff}
+#strip{display:flex;gap:2px;align-items:end;overflow-x:auto;min-height:55px;padding:3px 1px;scrollbar-width:thin}#outcomes>div{min-width:0}
+#strip button{padding:0;flex:1;min-width:7px;height:50px;border:0;border-bottom:4px solid #ffb567;border-radius:1px;background:linear-gradient(transparent 8%,#c58145 8%)}
+#strip .halved{background:linear-gradient(transparent 58%,#3c968a 58%);border-color:#49dfcf}#strip .waiting{background:#58646a}
+#strip .chosen,#strip button:hover{outline:1px solid white;outline-offset:0}
+input[type=range]{height:24px;margin:6px 0}button:disabled{cursor:default}
+@media(max-width:940px){.workspace,#outcomes{grid-template-columns:1fr;gap:0}#case,.below>section+section{border-left:0;border-top:1px solid var(--line);padding:18px 0}#strip{padding-bottom:7px}#strip button{min-width:24px}#queue button{grid-template-columns:1fr 1fr}#axis{font-size:12px}#tags{font-size:14px}#outcomes .note{gap:3px}#case h2{font-size:26px}}
+
+#strip{position:relative}#strip button{min-width:24px;height:39px}
+@media(min-width:941px){#strip{display:grid;grid-template-columns:repeat(26,minmax(24px,1fr));gap:4px 2px;overflow:auto}#strip button{height:28px;min-height:28px}#outcomes{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}}
+@media(max-width:940px){#axis{padding-left:5%}.title p{font-size:15px}}
+
+#lens:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:26px;align-items:center;border-top:1px solid var(--line);padding:16px 0}
+#lens h2{font-size:21px}#lens p{margin-bottom:4px;color:var(--sub)}#lens strong{color:var(--ink)}#lens a,#auditCsv{font:14px "Segoe UI",sans-serif;color:#87e4d9}
+#auditCsv{background:none;border:none;padding:4px 0;text-decoration:underline;text-underline-offset:3px;min-height:32px}
+#candles{display:flex;gap:2px;min-height:90px;margin-bottom:5px;overflow-x:auto}
+#candles button{flex:1;min-width:24px;position:relative;padding:0;border:none;background:transparent;font:13px Consolas,monospace;color:var(--sub);height:106px}
+#candles button[aria-pressed=true],#candles button:hover{background:#1d3436;color:white}#candles button:focus-visible{outline-offset:-2px}
+#candles button i,#candles button b{display:block;width:2px;position:absolute;left:50%;background:var(--c);min-height:1px}
+#candles button b{left:24%;width:52%}#candles span{position:absolute;bottom:1px;left:0;right:0}#readout{font:14px Consolas,monospace;color:var(--ink)}
+@media(max-width:940px){#lens:not([hidden]){grid-template-columns:minmax(0,1fr);gap:10px}}

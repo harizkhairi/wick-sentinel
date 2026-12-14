@@ -6,7 +6,13 @@ A reporter sees an odd SOL close. Should the team check one venue or question th
 
 ## Try a real case
 
-Choose **Replay a case**. On 4 December 2026 at 23:00 UTC two pools closed about 55 basis points below the CoinGecko mark. Meteora was above it. Compare those gaps in the evidence panel, then filter to **One venue** and select another case. The next close appears separately for retrospective review.
+The saved view opens on the highest-scoring hour. **Replay a case** returns to the leading case for the selected filter. On 4 December 2026 at 23:00 UTC two pools closed about 55 basis points below the CoinGecko mark. Meteora was above it. Compare those gaps in the evidence panel, then filter to **One venue** and select another case. The next close appears separately for retrospective review.
+
+## Inspect the five-minute evidence
+
+Select one of the 12 candles in **Inside the flagged hour**. The largest five-minute open-to-close change is highlighted. These bars come from the leading pool on GeckoTerminal. The archived drill-down appears only when it has 12 consecutive timestamps for that hour and its final close matches the hourly pool close within $0.0001. These bars are for review and never enter the anomaly score.
+
+**One hour later** asks whether the same pool’s absolute gap shrank by more than half. In the saved run this happened in 29 of 51 cases. Unfinished hours are excluded from the denominator. This measures what followed the alert. There are no ground-truth labels for model accuracy. Download the follow-ups as CSV or select any mark to see the corresponding decision.
 
 ## Run the autonomous agent
 
